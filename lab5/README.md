@@ -103,4 +103,8 @@ The project demonstrates:
 
 ### 10. Conclusion
 
+<<<<<<< HEAD
 This lab demonstrates a complete Machine Learning workflow involving data preparation, model development, cross-validation, hyperparameter tuning, and performance evaluation for both classification and regression problems.
+=======
+This lab demonstrates a complete Machine Learning workflow involving data preparation, model development, cross-validation, hyperparameter tuning, and performance evaluation for both classification and regression problems.
+>>>>>>> cd5a354 (Add Lab 5 documentation and requirements)
